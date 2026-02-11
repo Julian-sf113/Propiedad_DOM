@@ -1,3 +1,22 @@
+p{
+    color: red;
+    font-size: 20px;
+}
+
+.parrafo{
+    color: green;
+    font-size: 20px;
+}
+
+.documento{
+    color: blue;
+    font-size: 20px;
+}
+
+.bg{
+    color: yellow;
+}
+
 form{
     display: flex;
     flex-direction: column;
