@@ -1,4 +1,4 @@
-p{
+/* p{
     color: red;
     font-size: 20px;
 }
@@ -15,7 +15,7 @@ p{
 
 .bg{
     color: yellow;
-}
+} */
 
 form{
     display: flex;
